@@ -1,0 +1,237 @@
+﻿SPL/NAC ID,分组,侧别,名称,English,缩写,原始标签,原体素数,说明
+1032,额叶,L,额极,Frontal pole,FP,left_frontal_pole,994,额叶最前端。参与长程计划、在多个目标之间切换及对自身思维的监控。
+2032,额叶,R,额极,Frontal pole,FP,right_frontal_pole,815,额叶最前端。参与长程计划、在多个目标之间切换及对自身思维的监控。
+1028,额叶,L,额上回,Superior frontal gyrus,SFG,left_superior_frontal_gyrus,24162,位于额上沟上方并延至内侧面。前部涉及认知控制，内侧后部邻近辅助运动区。
+2028,额叶,R,额上回,Superior frontal gyrus,SFG,right_superior_frontal_gyrus,23461,位于额上沟上方并延至内侧面。前部涉及认知控制，内侧后部邻近辅助运动区。
+1027,额叶,L,额中回前部,Rostral middle frontal gyrus,rMFG,anterior_part_of_left_middle_frontal_gyrus,14334,在额上沟与额下沟之间靠前。部分区域参与工作记忆和规划，并不等同于整个背外侧前额叶。
+2027,额叶,R,额中回前部,Rostral middle frontal gyrus,rMFG,anterior_part_of_right_middle_frontal_gyrus,19140,在额上沟与额下沟之间靠前。部分区域参与工作记忆和规划，并不等同于整个背外侧前额叶。
+1003,额叶,L,额中回后部,Caudal middle frontal gyrus,cMFG,posterior_part_of_left_middle_frontal_gyrus,6912,额中回靠中央前沟的一段，涉及注意定向、动作准备及执行控制。
+2003,额叶,R,额中回后部,Caudal middle frontal gyrus,cMFG,posterior_part_of_right_middle_frontal_gyrus,4817,额中回靠中央前沟的一段，涉及注意定向、动作准备及执行控制。
+1018,额叶,L,额下回盖部,Pars opercularis,IFGop,opercular_part_of_left_inferior_frontal_gyrus,5691,额下回后部，覆盖部分岛叶。优势半球常参与言语运动加工；右侧也参与反应抑制。
+2018,额叶,R,额下回盖部,Pars opercularis,IFGop,opercular_part_of_right_inferior_frontal_gyrus,3805,额下回后部，覆盖部分岛叶。优势半球常参与言语运动加工；右侧也参与反应抑制。
+1020,额叶,L,额下回三角部,Pars triangularis,IFGtri,triangular_part_of_left_inferior_frontal_gyrus,4025,位于额下回盖部前方，夹在外侧沟分支之间。参与语言和语义选择。
+2020,额叶,R,额下回三角部,Pars triangularis,IFGtri,triangular_part_of_right_inferior_frontal_gyrus,4395,位于额下回盖部前方，夹在外侧沟分支之间。参与语言和语义选择。
+1019,额叶,L,额下回眶部,Pars orbitalis,IFGorb,orbital_part_of_left_inferior_frontal_gyrus,2367,额下回前下方，邻近眶面。参与语义提取、情绪与价值加工。
+2019,额叶,R,额下回眶部,Pars orbitalis,IFGorb,orbital_part_of_right_inferior_frontal_gyrus,3127,额下回前下方，邻近眶面。参与语义提取、情绪与价值加工。
+1012,额叶,L,外侧眶回,Lateral orbital gyrus,lOFC,left_lateral_orbital_gyrus,8616,额叶眶面外侧，属于眶额皮层的一部分。与结果评估、奖惩变化和行为调整有关。
+2012,额叶,R,外侧眶回,Lateral orbital gyrus,lOFC,right_lateral_orbital_gyrus,8611,额叶眶面外侧，属于眶额皮层的一部分。与结果评估、奖惩变化和行为调整有关。
+1014,额叶,L,直回,Gyrus rectus,GR,left_straight_gyrus,4709,位于额叶眶面最内侧、嗅沟内侧。是辨认内侧眶额皮层与腹内侧前额叶的重要地标。
+2014,额叶,R,直回,Gyrus rectus,GR,right_straight_gyrus,5345,位于额叶眶面最内侧、嗅沟内侧。是辨认内侧眶额皮层与腹内侧前额叶的重要地标。
+1024,额叶,L,中央前回,Precentral gyrus,M1 PrCG,left_precentral_gyrus,16832,紧邻中央沟前方，包含初级运动皮层。运动躯体定位大体从内侧下肢延伸到外侧面部。
+2024,额叶,R,中央前回,Precentral gyrus,M1 PrCG,right_precentral_gyrus,15323,紧邻中央沟前方，包含初级运动皮层。运动躯体定位大体从内侧下肢延伸到外侧面部。
+1017,额叶,L,中央旁小叶,Paracentral lobule,PCL,left_paracentral_lobule,5156,绕中央沟上端向半球内侧延伸，跨额叶和顶叶。前后部参与对侧下肢运动与感觉。
+2017,额叶,R,中央旁小叶,Paracentral lobule,PCL,right_paracentral_lobule,4533,绕中央沟上端向半球内侧延伸，跨额叶和顶叶。前后部参与对侧下肢运动与感觉。
+1022,顶叶,L,中央后回,Postcentral gyrus,S1 PoCG,left_postcentral_gyrus,12306,在中央沟后方，包含初级躯体感觉皮层。加工触觉及本体感觉，具有躯体定位。
+2022,顶叶,R,中央后回,Postcentral gyrus,S1 PoCG,right_postcentral_gyrus,9844,在中央沟后方，包含初级躯体感觉皮层。加工触觉及本体感觉，具有躯体定位。
+1029,顶叶,L,顶上小叶,Superior parietal lobule,SPL,left_superior_parietal_lobule,16159,位于顶内沟上方。参与空间注意、物体定位及视觉引导的动作。
+2029,顶叶,R,顶上小叶,Superior parietal lobule,SPL,right_superior_parietal_lobule,14368,位于顶内沟上方。参与空间注意、物体定位及视觉引导的动作。
+1008,顶叶,L,顶下小叶后部,Inferior parietal lobule,IPL AG,left_inferior_parietal_lobule,12947,位于顶内沟下方。本图谱将缘上回单独标出；此区主要对应较后的角回邻域，参与多模态整合。
+2008,顶叶,R,顶下小叶后部,Inferior parietal lobule,IPL AG,right_inferior_parietal_lobule,16166,位于顶内沟下方。本图谱将缘上回单独标出；此区主要对应较后的角回邻域，参与多模态整合。
+1031,顶叶,L,缘上回,Supramarginal gyrus,SMG,left_supramarginal_gyrus,13695,环绕外侧沟后端，属于顶下小叶。参与音韵加工、注意转移和动作表征。
+2031,顶叶,R,缘上回,Supramarginal gyrus,SMG,right_supramarginal_gyrus,10853,环绕外侧沟后端，属于顶下小叶。参与音韵加工、注意转移和动作表征。
+1025,顶叶,L,楔前叶,Precuneus,PCu,left_precuneus,11954,内侧顶叶，位于楔叶前方和后扣带回上方。涉及情景记忆、空间想象和自我相关加工。
+2025,顶叶,R,楔前叶,Precuneus,PCu,right_precuneus,12104,内侧顶叶，位于楔叶前方和后扣带回上方。涉及情景记忆、空间想象和自我相关加工。
+1033,颞叶,L,颞极,Temporal pole,TP,left_temporal_pole,3243,颞叶前端，邻近眶额区和杏仁核。与人物知识、社会情绪和语义加工相关。
+2033,颞叶,R,颞极,Temporal pole,TP,right_temporal_pole,2588,颞叶前端，邻近眶额区和杏仁核。与人物知识、社会情绪和语义加工相关。
+1030,颞叶,L,颞上回,Superior temporal gyrus,STG,left_superior_temporal_gyrus,13342,沿外侧沟下方走行，涉及声音和语言加工。后部参与理解听觉语言信息。
+2030,颞叶,R,颞上回,Superior temporal gyrus,STG,right_superior_temporal_gyrus,13983,沿外侧沟下方走行，涉及声音和语言加工。后部参与理解听觉语言信息。
+1034,颞叶,L,颞横回,Transverse temporal gyrus,HG Heschl,left_transverse_temporal_gyrus,2422,又称赫施尔回，位于外侧沟深部的颞叶上面，包含初级听觉皮层。
+2034,颞叶,R,颞横回,Transverse temporal gyrus,HG Heschl,right_transverse_temporal_gyrus,2161,又称赫施尔回，位于外侧沟深部的颞叶上面，包含初级听觉皮层。
+1001,颞叶,L,颞上沟沟岸,Banks of superior temporal sulcus,banksSTS,left_superior_temporal_gyrus_(banks_of_left_superior_temporal_sulcus),2669,颞上沟两侧皮层，介于颞上回与颞中回之间。与视听整合、社会线索加工相关。
+2001,颞叶,R,颞上沟沟岸,Banks of superior temporal sulcus,banksSTS,right_superior_temporal_gyrus_(banks_of_right_superior_temporal_sulcus),2377,颞上沟两侧皮层，介于颞上回与颞中回之间。与视听整合、社会线索加工相关。
+1015,颞叶,L,颞中回,Middle temporal gyrus,MTG,left_middle_temporal_gyrus,13043,颞上沟下方的外侧颞叶皮层，参与语义、事件和语言理解。
+2015,颞叶,R,颞中回,Middle temporal gyrus,MTG,right_middle_temporal_gyrus,12780,颞上沟下方的外侧颞叶皮层，参与语义、事件和语言理解。
+1009,颞叶,L,颞下回,Inferior temporal gyrus,ITG,left_inferior_temporal_gyrus,10433,位于颞叶外侧下缘，是视觉腹侧通路的一部分，涉及物体和形状辨认。
+2009,颞叶,R,颞下回,Inferior temporal gyrus,ITG,right_inferior_temporal_gyrus,11153,位于颞叶外侧下缘，是视觉腹侧通路的一部分，涉及物体和形状辨认。
+1007,颞叶,L,梭状回,Fusiform gyrus,FG,left_fusiform_gyrus,9883,横跨腹侧颞枕部，位于侧副沟与枕颞沟之间。涉及面孔、文字、物体等复杂视觉加工。
+2007,颞叶,R,梭状回,Fusiform gyrus,FG,right_fusiform_gyrus,10968,横跨腹侧颞枕部，位于侧副沟与枕颞沟之间。涉及面孔、文字、物体等复杂视觉加工。
+1011,枕叶,L,枕外侧回,Lateral occipital gyrus,LOG,left_lateral_occipital_gyrus,13771,位于枕叶外侧，参与视觉形状分析与物体识别。
+2011,枕叶,R,枕外侧回,Lateral occipital gyrus,LOG,right_lateral_occipital_gyrus,12427,位于枕叶外侧，参与视觉形状分析与物体识别。
+1005,枕叶,L,楔叶,Cuneus,Cun,left_cuneus,2734,位于枕叶内侧面，距状沟上方与顶枕沟后方。与对侧下方视野的视觉加工有关。
+2005,枕叶,R,楔叶,Cuneus,Cun,right_cuneus,4344,位于枕叶内侧面，距状沟上方与顶枕沟后方。与对侧下方视野的视觉加工有关。
+1013,枕叶,L,舌回,Lingual gyrus,LG,left_lingual_gyrus,8406,距状沟下方的枕颞内侧面结构，参与对侧上方视野和视觉模式加工。
+2013,枕叶,R,舌回,Lingual gyrus,LG,right_lingual_gyrus,7479,距状沟下方的枕颞内侧面结构，参与对侧上方视野和视觉模式加工。
+1021,枕叶,L,距状沟周围视觉皮层,Pericalcarine visual cortex,V1,left_visual_cortex,1860,沿枕叶内侧距状沟分布，邻近初级视觉皮层。图谱边界不代表精确的功能性视野分区。
+2021,枕叶,R,距状沟周围视觉皮层,Pericalcarine visual cortex,V1,right_visual_cortex,3197,沿枕叶内侧距状沟分布，邻近初级视觉皮层。图谱边界不代表精确的功能性视野分区。
+1000,岛叶,L,岛叶,Insula,INS IC,left_insula,6885,隐藏在外侧沟内。后部偏向感觉与内感受加工，前部参与主观感受、显著性评估及网络协调。
+2000,岛叶,R,岛叶,Insula,INS IC,right_insula,6453,隐藏在外侧沟内。后部偏向感觉与内感受加工，前部参与主观感受、显著性评估及网络协调。
+1035,岛叶,L,岛阈,Limen insulae,LI,left_limen_insulae,548,位于岛叶前下缘，是外侧沟深部通向颞叶前内侧的解剖地标。
+2035,岛叶,R,岛阈,Limen insulae,LI,right_limen_insulae,918,位于岛叶前下缘，是外侧沟深部通向颞叶前内侧的解剖地标。
+1026,边缘叶,L,前扣带回吻侧部,Rostral anterior cingulate gyrus,rACC,rostral_part_of_left_anterior_cingulate_gyrus,2224,绕胼胝体膝部前方分布，参与情绪、价值和自主反应调节。
+2026,边缘叶,R,前扣带回吻侧部,Rostral anterior cingulate gyrus,rACC,rostral_part_of_right_anterior_cingulate_gyrus,1983,绕胼胝体膝部前方分布，参与情绪、价值和自主反应调节。
+1002,边缘叶,L,前扣带回尾侧部,Caudal anterior cingulate gyrus,cACC dACC,caudal_part_of_left_anterior_cingulate_gyrus,1740,较靠后、靠背侧的前扣带区域。常与冲突监测、努力分配、疼痛及显著性加工联系起来。
+2002,边缘叶,R,前扣带回尾侧部,Caudal anterior cingulate gyrus,cACC dACC,caudal_part_of_right_anterior_cingulate_gyrus,3021,较靠后、靠背侧的前扣带区域。常与冲突监测、努力分配、疼痛及显著性加工联系起来。
+1023,边缘叶,L,后扣带回,Posterior cingulate gyrus,PCC,left_posterior_cingulate_gyrus,3722,位于胼胝体体部后段和压部上方，邻近楔前叶，是默认模式网络的代表区域。
+2023,边缘叶,R,后扣带回,Posterior cingulate gyrus,PCC,right_posterior_cingulate_gyrus,4188,位于胼胝体体部后段和压部上方，邻近楔前叶，是默认模式网络的代表区域。
+1010,边缘叶,L,扣带回峡,Isthmus of cingulate gyrus,isthmus,isthmus_of_left_cingulate_gyrus,2219,在胼胝体压部后下方由扣带回过渡至海马旁回，连接两处内侧皮层。
+2010,边缘叶,R,扣带回峡,Isthmus of cingulate gyrus,isthmus,isthmus_of_right_cingulate_gyrus,2682,在胼胝体压部后下方由扣带回过渡至海马旁回，连接两处内侧皮层。
+1016,边缘叶,L,海马旁回,Parahippocampal gyrus,PHG,left_parahippocampal_gyrus,1989,位于内侧颞叶下表面，邻近海马。与情景、空间背景及记忆编码相关。
+2016,边缘叶,R,海马旁回,Parahippocampal gyrus,PHG,right_parahippocampal_gyrus,1900,位于内侧颞叶下表面，邻近海马。与情景、空间背景及记忆编码相关。
+1006,边缘叶,L,环回,Gyrus ambiens,GA,left_ambiens_gyrus,2117,海马旁回前内侧、钩附近的小回。原图谱称 ambiens gyrus，邻近内嗅皮层。
+2006,边缘叶,R,环回,Gyrus ambiens,GA,right_ambiens_gyrus,2781,海马旁回前内侧、钩附近的小回。原图谱称 ambiens gyrus，邻近内嗅皮层。
+11,基底节及邻近结构,L,尾状核,Caudate nucleus,Cd CN,left_caudate_nucleus,4711,沿侧脑室呈弯曲走行，头部邻近额角。属背侧纹状体，前部常参与结果预期与目标导向选择。
+50,基底节及邻近结构,R,尾状核,Caudate nucleus,Cd CN,right_caudate_nucleus,4645,沿侧脑室呈弯曲走行，头部邻近额角。属背侧纹状体，前部常参与结果预期与目标导向选择。
+12,基底节及邻近结构,L,壳核,Putamen,Pu Put,left_putamen,5958,又称壳、豆状核外侧部。位于苍白球外侧，与尾状核共同构成背侧纹状体；后部与感觉运动和熟练动作有关。
+51,基底节及邻近结构,R,壳核,Putamen,Pu Put,right_putamen,5607,又称壳、豆状核外侧部。位于苍白球外侧，与尾状核共同构成背侧纹状体；后部与感觉运动和熟练动作有关。
+26,基底节及邻近结构,L,伏隔核,Nucleus accumbens,NAc NAcc VS,left_nucleus_accumbens,868,位于尾状核头与壳核腹侧交界。是腹侧纹状体的一部分，整合动机、奖赏线索和行动信息。
+58,基底节及邻近结构,R,伏隔核,Nucleus accumbens,NAc NAcc VS,right_nucleus_accumbens,808,位于尾状核头与壳核腹侧交界。是腹侧纹状体的一部分，整合动机、奖赏线索和行动信息。
+13,基底节及邻近结构,L,苍白球外侧部,External globus pallidus,GPe,left_globus_pallidus_pars_externa,1382,壳核内侧、苍白球内侧部外方。参与基底节间接通路以及与底丘脑核之间的调节。
+52,基底节及邻近结构,R,苍白球外侧部,External globus pallidus,GPe,right_globus_pallidus_pars_externa,1377,壳核内侧、苍白球内侧部外方。参与基底节间接通路以及与底丘脑核之间的调节。
+25,基底节及邻近结构,L,苍白球内侧部,Internal globus pallidus,GPi,left_globus_pallidus_pars_interna,890,豆状核深部，是基底节主要输出核之一，向丘脑等靶点发出抑制性投射。
+83,基底节及邻近结构,R,苍白球内侧部,Internal globus pallidus,GPi,right_globus_pallidus_pars_interna,1022,豆状核深部，是基底节主要输出核之一，向丘脑等靶点发出抑制性投射。
+391,基底节及邻近结构,L,底丘脑核,Subthalamic nucleus,STN,left_subthalamic_nucleus,32,又称丘脑底核，位于丘脑下方、黑质上方。解剖属间脑，功能上参与基底节间接与超直接通路。
+390,基底节及邻近结构,R,底丘脑核,Subthalamic nucleus,STN,right_subthalamic_nucleus,32,又称丘脑底核，位于丘脑下方、黑质上方。解剖属间脑，功能上参与基底节间接与超直接通路。
+3001,基底节及邻近结构,L,屏状核,Claustrum,Cl,left_claustrum,2798,位于外囊与最外囊之间、岛叶深面的薄层灰质。因邻近壳核列于此，功能与分类仍在研究。
+3000,基底节及邻近结构,R,屏状核,Claustrum,Cl,right_claustrum,1830,位于外囊与最外囊之间、岛叶深面的薄层灰质。因邻近壳核列于此，功能与分类仍在研究。
+17,深部结构,L,海马,Hippocampus,HPC HC,left_hippocampus,4641,内侧颞叶深部，构成侧脑室颞角底部的一部分。参与情景记忆形成、空间导航及情境辨别。
+53,深部结构,R,海马,Hippocampus,HPC HC,right_hippocampus,4378,内侧颞叶深部，构成侧脑室颞角底部的一部分。参与情景记忆形成、空间导航及情境辨别。
+18,深部结构,L,杏仁核,Amygdala,AMY AMG,left_amygdala,1733,杏仁体位于海马头前上方，由多个核团组成。参与威胁与奖赏等生物学重要性学习，并非单一的恐惧中枢。
+54,深部结构,R,杏仁核,Amygdala,AMY AMG,right_amygdala,2166,杏仁体位于海马头前上方，由多个核团组成。参与威胁与奖赏等生物学重要性学习，并非单一的恐惧中枢。
+3003,深部结构,L,乳头体,Mammillary body,MB,left_mammillary_body,67,下丘脑底面成对隆起，接收穹隆纤维，经乳头丘脑束联系丘脑前核，是情景记忆系统的一环。
+3002,深部结构,R,乳头体,Mammillary body,MB,right_mammillary_body,76,下丘脑底面成对隆起，接收穹隆纤维，经乳头丘脑束联系丘脑前核，是情景记忆系统的一环。
+3007,深部结构,L,穹隆,Fornix,Fx,left_fornix_of_forebrain,741,海马结构的重要白质通路，沿丘脑上方弯行，联系乳头体、隔区等结构。
+3005,深部结构,R,穹隆,Fornix,Fx,right_fornix_of_forebrain,760,海马结构的重要白质通路，沿丘脑上方弯行，联系乳头体、隔区等结构。
+100,深部结构,L,乳头丘脑束,Mammillothalamic tract,MTT,left_mammillothalamic_tract,30,连接乳头体与丘脑前核的细小白质束，在边缘记忆环路中起中继作用。
+200,深部结构,R,乳头丘脑束,Mammillothalamic tract,MTT,right_mammillothalamic_tract,33,连接乳头体与丘脑前核的细小白质束，在边缘记忆环路中起中继作用。
+509,丘脑,L,丘脑前核,Anterior thalamic nucleus,ATN,left_anterior_thalamic_nucleus,196,接收乳头丘脑束，与扣带皮层相连，参与空间和情景记忆。
+508,丘脑,R,丘脑前核,Anterior thalamic nucleus,ATN,right_anterior_thalamic_nucleus,230,接收乳头丘脑束，与扣带皮层相连，参与空间和情景记忆。
+511,丘脑,L,丘脑背内侧核,Mediodorsal thalamic nucleus,MD,left_dorsomedial_thalamic_nucleus,930,又称内侧背核，与前额叶有广泛双向联系，参与工作记忆、选择及行为灵活性。
+510,丘脑,R,丘脑背内侧核,Mediodorsal thalamic nucleus,MD,right_dorsomedial_thalamic_nucleus,874,又称内侧背核，与前额叶有广泛双向联系，参与工作记忆、选择及行为灵活性。
+513,丘脑,L,丘脑中央中核,Centromedian thalamic nucleus,CM,left_centromedian_thalamic_nucleus,257,位于板内核群，联系纹状体与皮层，涉及唤醒、注意和行动选择。
+512,丘脑,R,丘脑中央中核,Centromedian thalamic nucleus,CM,right_centromedian_thalamic_nucleus,232,位于板内核群，联系纹状体与皮层，涉及唤醒、注意和行动选择。
+515,丘脑,L,丘脑腹前核,Ventral anterior thalamic nucleus,VA,left_ventral_anterior_thalamic_nucleus,735,接收基底节等来源的输入，参与向前运动区及额叶传递行动相关信息。
+514,丘脑,R,丘脑腹前核,Ventral anterior thalamic nucleus,VA,right_ventral_anterior_thalamic_nucleus,795,接收基底节等来源的输入，参与向前运动区及额叶传递行动相关信息。
+517,丘脑,L,丘脑腹外侧核,Ventral lateral thalamic nucleus,VL,left_ventral_lateral_thalamic_nucleus,933,运动丘脑的一部分，接收小脑、基底节等输入，并与运动皮层相连。
+516,丘脑,R,丘脑腹外侧核,Ventral lateral thalamic nucleus,VL,right_ventral_lateral_thalamic_nucleus,888,运动丘脑的一部分，接收小脑、基底节等输入，并与运动皮层相连。
+519,丘脑,L,丘脑外侧后核,Lateral posterior thalamic nucleus,LP,left_lateral_posterior_thalamic_nucleus,981,位于丘脑后外侧，联系顶叶等联合皮层，涉及空间注意。
+518,丘脑,R,丘脑外侧后核,Lateral posterior thalamic nucleus,LP,right_lateral_posterior_thalamic_nucleus,704,位于丘脑后外侧，联系顶叶等联合皮层，涉及空间注意。
+521,丘脑,L,丘脑外侧背核,Lateral dorsal thalamic nucleus,LD,left_lateral_dorsal_thalamic_nucleus,176,位于丘脑背侧，与扣带回及内侧颞叶系统相关，参与空间定向。
+520,丘脑,R,丘脑外侧背核,Lateral dorsal thalamic nucleus,LD,right_lateral_dorsal_thalamic_nucleus,88,位于丘脑背侧，与扣带回及内侧颞叶系统相关，参与空间定向。
+523,丘脑,L,丘脑腹后内侧核,Ventral posteromedial nucleus,VPM,left_ventral_posteromedial_thalamic_nucleus,205,主要中继面部躯体感觉信息；其小细胞部与味觉传入有关。
+522,丘脑,R,丘脑腹后内侧核,Ventral posteromedial nucleus,VPM,right_ventral_posteromedial_thalamic_nucleus,261,主要中继面部躯体感觉信息；其小细胞部与味觉传入有关。
+525,丘脑,L,丘脑腹后外侧核,Ventral posterolateral nucleus,VPL,left_ventral_posterolateral_thalamic_nucleus,1057,主要中继躯干与四肢感觉信息，经内囊投向躯体感觉皮层。
+524,丘脑,R,丘脑腹后外侧核,Ventral posterolateral nucleus,VPL,right_ventral_posterolateral_thalamic_nucleus,969,主要中继躯干与四肢感觉信息，经内囊投向躯体感觉皮层。
+507,丘脑,L,丘脑枕,Pulvinar,Pul,left_pulvinar,2020,丘脑后端的隆起，广泛连接视觉与联合皮层，参与注意和跨区域协调。
+506,丘脑,R,丘脑枕,Pulvinar,Pul,right_pulvinar,1706,丘脑后端的隆起，广泛连接视觉与联合皮层，参与注意和跨区域协调。
+503,丘脑,L,内侧膝状体,Medial geniculate body,MGB,left_medial_geniculate_body,163,听觉丘脑中继站，接受下丘等输入，向颞叶听觉皮层投射。
+502,丘脑,R,内侧膝状体,Medial geniculate body,MGB,right_medial_geniculate_body,168,听觉丘脑中继站，接受下丘等输入，向颞叶听觉皮层投射。
+505,丘脑,L,外侧膝状体,Lateral geniculate body,LGB LGN,left_lateral_geniculate_body,263,视觉中继站，接收视束纤维，经视辐射联系枕叶初级视觉皮层。
+504,丘脑,R,外侧膝状体,Lateral geniculate body,LGB LGN,right_lateral_geniculate_body,260,视觉中继站，接收视束纤维，经视辐射联系枕叶初级视觉皮层。
+501,丘脑,L,丘脑内髓板,Internal medullary lamina,IML,left_internal_medullary_lamina,503,丘脑内部的白质板，分隔主要核群，其间分布板内核。
+500,丘脑,R,丘脑内髓板,Internal medullary lamina,IML,right_internal_medullary_lamina,558,丘脑内部的白质板，分隔主要核群，其间分布板内核。
+380,下丘脑,L,下丘脑前上部,Anterosuperior hypothalamus,Hyp,left_anterior_superior_hypothalamus,46,邻近视前区，是辨认下丘脑前部的地标。此处按解剖地标分区，并非单个核团。
+385,下丘脑,R,下丘脑前上部,Anterosuperior hypothalamus,Hyp,right_anterior_superior_hypothalamus,46,邻近视前区，是辨认下丘脑前部的地标。此处按解剖地标分区，并非单个核团。
+381,下丘脑,L,下丘脑前下部,Anteroinferior hypothalamus,Hyp,left_anterior_inferior_hypothalamus,27,邻近视交叉和第三脑室前下方，与昼夜节律相关核团位置接近。此处按解剖地标分区，并非单个核团。
+386,下丘脑,R,下丘脑前下部,Anteroinferior hypothalamus,Hyp,right_anterior_inferior_hypothalamus,27,邻近视交叉和第三脑室前下方，与昼夜节律相关核团位置接近。此处按解剖地标分区，并非单个核团。
+382,下丘脑,L,下丘脑结节上部,Superior tuberal hypothalamus,Hyp,left_superior_tuberal_hypothalamus,247,位于第三脑室旁，涉及自主、进食和能量平衡调节。此处按解剖地标分区，并非单个核团。
+387,下丘脑,R,下丘脑结节上部,Superior tuberal hypothalamus,Hyp,right_superior_tuberal_hypothalamus,256,位于第三脑室旁，涉及自主、进食和能量平衡调节。此处按解剖地标分区，并非单个核团。
+383,下丘脑,L,下丘脑结节下部,Inferior tuberal hypothalamus,Hyp,left_inferior_tuberal_hypothalamus,200,位于第三脑室底两旁，邻近弓状核与正中隆起，是辨认垂体调控通路的地标。此处按解剖地标分区，并非单个核团。
+388,下丘脑,R,下丘脑结节下部,Inferior tuberal hypothalamus,Hyp,right_inferior_tuberal_hypothalamus,209,位于第三脑室底两旁，邻近弓状核与正中隆起，是辨认垂体调控通路的地标。此处按解剖地标分区，并非单个核团。
+384,下丘脑,L,下丘脑后上部,Posterosuperior hypothalamus,Hyp,left_posterior_superior_hypothalamus,93,靠近乳头体上方及中脑交界区，与觉醒和自主调节系统相邻。此处按解剖地标分区，并非单个核团。
+389,下丘脑,R,下丘脑后上部,Posterosuperior hypothalamus,Hyp,right_posterior_superior_hypothalamus,56,靠近乳头体上方及中脑交界区，与觉醒和自主调节系统相邻。此处按解剖地标分区，并非单个核团。
+72,松果体与垂体,M,松果体,Pineal gland,Pineal,pineal_body,99,位于第三脑室后方、中脑顶盖上方，分泌褪黑素，参与昼夜节律调节。
+3008,松果体与垂体,M,神经垂体漏斗,Infundibulum of neurohypophysis,Inf,infundibulum_of_neurohypophysis,78,连接下丘脑与垂体的柄状结构。漏斗上端邻近正中隆起；两者不能视作同一结构。
+3011,松果体与垂体,M,腺垂体,Adenohypophysis,AP,adenohypophysis,227,垂体前叶为主的腺体组织，接受门脉血中下丘脑激素的调节。多巴胺对泌乳素分泌有持续抑制作用。
+3012,松果体与垂体,M,神经垂体,Neurohypophysis,PP,neurohypophysis,177,以垂体后叶为主，储存和释放由下丘脑神经元合成的抗利尿激素与催产素。
+40,脑干与中脑核团,M,中脑,Midbrain,Mesencephalon,part_of_midbrain,10387,位于间脑和脑桥之间。此标签为中脑主体；黑质、红核及上、下丘可单独选择。腹侧被盖区未独立分割。
+35,脑干与中脑核团,M,脑桥,Pons,Pons,pons,18163,脑干中段，腹侧有连接大脑与小脑的中继系统。背侧构成第四脑室底的一部分。
+61,脑干与中脑核团,M,延髓,Medulla oblongata,Medulla,medulla_oblongata,7085,上接脑桥，下续脊髓。含呼吸、循环和吞咽等相关神经网络及上行、下行通路。
+66,脑干与中脑核团,L,黑质,Substantia nigra,SN SNc SNr,left_substantia_nigra,325,位于中脑大脑脚背侧。致密部多巴胺神经元投向纹状体，网状部参与基底节输出；本图谱不区分两部。
+71,脑干与中脑核团,R,黑质,Substantia nigra,SN SNc SNr,right_substantia_nigra,331,位于中脑大脑脚背侧。致密部多巴胺神经元投向纹状体，网状部参与基底节输出；本图谱不区分两部。
+79,脑干与中脑核团,L,红核,Red nucleus,RN,left_red_nucleus,148,位于中脑被盖，接受小脑和运动相关皮层输入，参与运动协调。
+84,脑干与中脑核团,R,红核,Red nucleus,RN,right_red_nucleus,148,位于中脑被盖，接受小脑和运动相关皮层输入，参与运动协调。
+3021,脑干与中脑核团,L,上丘,Superior colliculus,SC,left_superior_colliculus,67,中脑顶盖上方的成对隆起，整合多种感觉线索，参与定向和眼球运动。
+3020,脑干与中脑核团,R,上丘,Superior colliculus,SC,right_superior_colliculus,68,中脑顶盖上方的成对隆起，整合多种感觉线索，参与定向和眼球运动。
+3023,脑干与中脑核团,L,下丘,Inferior colliculus,IC,left_inferior_colliculus,65,中脑顶盖下方的听觉中继核团，经下丘臂与内侧膝状体相连。
+3022,脑干与中脑核团,R,下丘,Inferior colliculus,IC,right_inferior_colliculus,66,中脑顶盖下方的听觉中继核团，经下丘臂与内侧膝状体相连。
+3031,脑干与中脑核团,L,上丘臂,Brachium of superior colliculus,BSC,brachia_of_left_superior_colliculus,84,自上丘向外侧走行的纤维束，联系外侧膝状体邻域和视束。
+3030,脑干与中脑核团,R,上丘臂,Brachium of superior colliculus,BSC,brachia_of_right_superior_colliculus,88,自上丘向外侧走行的纤维束，联系外侧膝状体邻域和视束。
+3033,脑干与中脑核团,L,下丘臂,Brachium of inferior colliculus,BIC,brachia_of_left_inferior_colliculus,80,自下丘走向内侧膝状体的纤维束，传递听觉信息。
+3032,脑干与中脑核团,R,下丘臂,Brachium of inferior colliculus,BIC,brachia_of_right_inferior_colliculus,79,自下丘走向内侧膝状体的纤维束，传递听觉信息。
+3004,白质与视觉通路,M,胼胝体,Corpus callosum,CC,corpus_callosum,26984,连接左右大脑半球的主要连合纤维，在正中矢状面呈弓形，可辨认膝、体和压部。
+142,白质与视觉通路,M,前连合,Anterior commissure,AC,anterior_commissure,726,连接两侧颞叶等区域。穿过中线的前连合是辨认纹状体前、后方位的重要解剖标志。
+2,白质与视觉通路,L,大脑半球白质,Cerebral white matter,WM,white_matter_of_left_cerebral_hemisphere,232456,位于大脑皮层深面，包括投射、联络及连合纤维。该标签不表示可分离的个体纤维束。
+41,白质与视觉通路,R,大脑半球白质,Cerebral white matter,WM,white_matter_of_right_cerebral_hemisphere,235883,位于大脑皮层深面，包括投射、联络及连合纤维。该标签不表示可分离的个体纤维束。
+7,白质与视觉通路,L,小脑半球白质,Cerebellar white matter,CWM,white_matter_of_left_hemisphere_of_cerebellum,14138,分支伸向小脑叶片，切面上呈树枝状。白质深部包绕小脑深核。
+46,白质与视觉通路,R,小脑半球白质,Cerebellar white matter,CWM,white_matter_of_right_hemisphere_of_cerebellum,13537,分支伸向小脑叶片，切面上呈树枝状。白质深部包绕小脑深核。
+77,白质与视觉通路,L,视神经,Optic nerve,CN II,left_optic_nerve,466,由视网膜神经节细胞轴突组成，在视交叉处部分交叉。本模型仅保留图谱标注的节段。
+215,白质与视觉通路,R,视神经,Optic nerve,CN II,right_optic_nerve,500,由视网膜神经节细胞轴突组成，在视交叉处部分交叉。本模型仅保留图谱标注的节段。
+85,白质与视觉通路,M,视交叉,Optic chiasm,OC,optic_chiasm,398,位于下丘脑底部、垂体上方。两侧鼻侧半视网膜纤维在此交叉。
+78,白质与视觉通路,L,视束,Optic tract,OT,left_optic_tract,330,位于视交叉后方，绕大脑脚向后外侧走行，主要传递对侧视野信息至外侧膝状体。
+216,白质与视觉通路,R,视束,Optic tract,OT,right_optic_tract,357,位于视交叉后方，绕大脑脚向后外侧走行，主要传递对侧视野信息至外侧膝状体。
+4,脑室与相邻结构,L,侧脑室,Lateral ventricle,LV,left_lateral_ventricle,10162,位于大脑半球深部的脑脊液腔，经室间孔与第三脑室相通。本图谱将颞角单独列出。
+43,脑室与相邻结构,R,侧脑室,Lateral ventricle,LV,right_lateral_ventricle,8341,位于大脑半球深部的脑脊液腔，经室间孔与第三脑室相通。本图谱将颞角单独列出。
+5,脑室与相邻结构,L,侧脑室颞角,Temporal horn,ILV,temporal_horn_of_left_lateral_ventricle,1109,又称下角，伸入颞叶。海马构成其底部的重要隆起。
+44,脑室与相邻结构,R,侧脑室颞角,Temporal horn,ILV,temporal_horn_of_right_lateral_ventricle,1071,又称下角，伸入颞叶。海马构成其底部的重要隆起。
+24,脑室与相邻结构,M,第三脑室,Third ventricle,3V,third_ventricle,1212,位于两侧间脑之间的狭腔，侧壁主要由丘脑和下丘脑构成，向后下通中脑水管。
+19,脑室与相邻结构,M,中脑水管,Cerebral aqueduct,Aq,aqueduct,216,贯穿中脑的细管，连接第三和第四脑室，周围为导水管周围灰质。
+15,脑室与相邻结构,M,第四脑室,Fourth ventricle,4V,fourth_ventricle,5582,位于脑桥和上段延髓背面与小脑之间。脑脊液经正中孔和外侧孔进入蛛网膜下腔。
+96,脑室与相邻结构,M,透明隔,Septum pellucidum,SP,pellucid_septum,433,位于胼胝体与穹隆之间的薄膜，分隔左右侧脑室前部，本身不是脑脊液腔。
+300,小脑蚓部,L,小脑蚓部 I–II 小叶,Vermis · I–II,I–II,left_I_II_v,337,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+334,小脑蚓部,R,小脑蚓部 I–II 小叶,Vermis · I–II,I–II,right_I_II_v,201,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+301,小脑蚓部,L,小脑蚓部 III 小叶,Vermis · III,III,left_III_v,939,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+335,小脑蚓部,R,小脑蚓部 III 小叶,Vermis · III,III,right_III_v,749,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+302,小脑蚓部,L,小脑蚓部 IV 小叶,Vermis · IV,IV,left_IV_v,1472,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+336,小脑蚓部,R,小脑蚓部 IV 小叶,Vermis · IV,IV,right_IV_v,845,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+303,小脑蚓部,L,小脑蚓部 V 小叶,Vermis · V,V,left_V_v,1903,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+337,小脑蚓部,R,小脑蚓部 V 小叶,Vermis · V,V,right_V_v,910,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+304,小脑蚓部,L,小脑蚓部 VI 小叶,Vermis · VI,VI,left_VI_v,575,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+338,小脑蚓部,R,小脑蚓部 VI 小叶,Vermis · VI,VI,right_VI_v,432,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+305,小脑蚓部,L,小脑蚓部 VIIAf 小叶,Vermis · VIIAf,VIIAf,left_VIIAf_v,86,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+339,小脑蚓部,R,小脑蚓部 VIIAf 小叶,Vermis · VIIAf,VIIAf,right_VIIAf_v,86,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+306,小脑蚓部,L,小脑蚓部 VIIAt 小叶,Vermis · VIIAt,VIIAt,left_VIIAt_v,20,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+340,小脑蚓部,R,小脑蚓部 VIIAt 小叶,Vermis · VIIAt,VIIAt,right_VIIAt_v,21,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+307,小脑蚓部,L,小脑蚓部 VIIB 小叶,Vermis · VIIB,VIIB,left_VIIB_v,176,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+341,小脑蚓部,R,小脑蚓部 VIIB 小叶,Vermis · VIIB,VIIB,right_VIIB_v,128,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+308,小脑蚓部,L,小脑蚓部 VIIIA 小叶,Vermis · VIIIA,VIIIA,left_VIIIA_v,787,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+342,小脑蚓部,R,小脑蚓部 VIIIA 小叶,Vermis · VIIIA,VIIIA,right_VIIIA_v,450,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+309,小脑蚓部,L,小脑蚓部 VIIIB 小叶,Vermis · VIIIB,VIIIB,left_VIIIB_v,306,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+343,小脑蚓部,R,小脑蚓部 VIIIB 小叶,Vermis · VIIIB,VIIIB,right_VIIIB_v,98,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+310,小脑蚓部,L,小脑蚓部 IX 小叶,Vermis · IX,IX,left_IX_v,457,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+344,小脑蚓部,R,小脑蚓部 IX 小叶,Vermis · IX,IX,right_IX_v,189,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+311,小脑蚓部,L,小脑蚓部 X 小叶,Vermis · X,X,left_X_v,251,位于绒球小结叶，和前庭系统联系密切，参与平衡与眼动控制。
+345,小脑蚓部,R,小脑蚓部 X 小叶,Vermis · X,X,right_X_v,79,位于绒球小结叶，和前庭系统联系密切，参与平衡与眼动控制。
+312,小脑半球内侧部,L,小脑半球内侧部 III 小叶,Medial hemisphere · III,III,left_III_m,26,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+346,小脑半球内侧部,R,小脑半球内侧部 III 小叶,Medial hemisphere · III,III,right_III_m,139,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+313,小脑半球内侧部,L,小脑半球内侧部 IV 小叶,Medial hemisphere · IV,IV,left_IV_m,260,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+347,小脑半球内侧部,R,小脑半球内侧部 IV 小叶,Medial hemisphere · IV,IV,right_IV_m,895,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+314,小脑半球内侧部,L,小脑半球内侧部 V 小叶,Medial hemisphere · V,V,left_V_m,806,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+348,小脑半球内侧部,R,小脑半球内侧部 V 小叶,Medial hemisphere · V,V,right_V_m,1962,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+315,小脑半球内侧部,L,小脑半球内侧部 VI 小叶,Medial hemisphere · VI,VI,left_VI_m,2897,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+349,小脑半球内侧部,R,小脑半球内侧部 VI 小叶,Medial hemisphere · VI,VI,right_VI_m,2437,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+316,小脑半球内侧部,L,小脑半球内侧部 脚 I,Medial hemisphere · CrusI,CrusI,left_VIIA_crusI_m,1007,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+350,小脑半球内侧部,R,小脑半球内侧部 脚 I,Medial hemisphere · CrusI,CrusI,right_VIIA_crusI_m,1160,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+317,小脑半球内侧部,L,小脑半球内侧部 脚 II,Medial hemisphere · CrusII,CrusII,left_VIIA_crusII_m,1842,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+351,小脑半球内侧部,R,小脑半球内侧部 脚 II,Medial hemisphere · CrusII,CrusII,right_VIIA_crusII_m,1324,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+318,小脑半球内侧部,L,小脑半球内侧部 VIIB 小叶,Medial hemisphere · VIIB,VIIB,left_VIIB_m,861,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+352,小脑半球内侧部,R,小脑半球内侧部 VIIB 小叶,Medial hemisphere · VIIB,VIIB,right_VIIB_m,832,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+319,小脑半球内侧部,L,小脑半球内侧部 VIIIA 小叶,Medial hemisphere · VIIIA,VIIIA,left_VIIIA_m,773,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+353,小脑半球内侧部,R,小脑半球内侧部 VIIIA 小叶,Medial hemisphere · VIIIA,VIIIA,right_VIIIA_m,1178,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+320,小脑半球内侧部,L,小脑半球内侧部 VIIIB 小叶,Medial hemisphere · VIIIB,VIIIB,left_VIIIB_m,617,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+354,小脑半球内侧部,R,小脑半球内侧部 VIIIB 小叶,Medial hemisphere · VIIIB,VIIIB,right_VIIIB_m,3095,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+321,小脑半球内侧部,L,小脑半球内侧部 IX 小叶,Medial hemisphere · IX,IX,left_IX_m,2645,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+355,小脑半球内侧部,R,小脑半球内侧部 IX 小叶,Medial hemisphere · IX,IX,right_IX_m,2224,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+322,小脑半球内侧部,L,小脑半球内侧部 X 小叶,Medial hemisphere · X,X,left_X_m,410,位于绒球小结叶，和前庭系统联系密切，参与平衡与眼动控制。
+356,小脑半球内侧部,R,小脑半球内侧部 X 小叶,Medial hemisphere · X,X,right_X_m,600,位于绒球小结叶，和前庭系统联系密切，参与平衡与眼动控制。
+323,小脑半球外侧部,L,小脑半球外侧部 V 小叶,Lateral hemisphere · V,V,left_V_l,2868,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+357,小脑半球外侧部,R,小脑半球外侧部 V 小叶,Lateral hemisphere · V,V,right_V_l,2556,位于小脑前叶。该区域主要参与姿势、肌张力和躯体运动的协调。
+324,小脑半球外侧部,L,小脑半球外侧部 VI 小叶,Lateral hemisphere · VI,VI,left_VI_l,6995,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+358,小脑半球外侧部,R,小脑半球外侧部 VI 小叶,Lateral hemisphere · VI,VI,right_VI_l,6537,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+327,小脑半球外侧部,L,小脑半球外侧部 脚 I-1,Lateral hemisphere · CrusI-1,CrusI-1,left_VIIA_crusI_l1,4326,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+361,小脑半球外侧部,R,小脑半球外侧部 脚 I-1,Lateral hemisphere · CrusI-1,CrusI-1,right_VIIA_crusI_l1,4073,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+328,小脑半球外侧部,L,小脑半球外侧部 脚 II-1,Lateral hemisphere · CrusII-1,CrusII-1,left_VIIA_crusII_l1,1940,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+362,小脑半球外侧部,R,小脑半球外侧部 脚 II-1,Lateral hemisphere · CrusII-1,CrusII-1,right_VIIA_crusII_l1,1729,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+329,小脑半球外侧部,L,小脑半球外侧部 VIIB 小叶,Lateral hemisphere · VIIB,VIIB,left_VIIB_l,2177,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+363,小脑半球外侧部,R,小脑半球外侧部 VIIB 小叶,Lateral hemisphere · VIIB,VIIB,right_VIIB_l,1370,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+330,小脑半球外侧部,L,小脑半球外侧部 VIIIA 小叶,Lateral hemisphere · VIIIA,VIIIA,left_VIIIA_l,2731,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+364,小脑半球外侧部,R,小脑半球外侧部 VIIIA 小叶,Lateral hemisphere · VIIIA,VIIIA,right_VIIIA_l,2775,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+331,小脑半球外侧部,L,小脑半球外侧部 VIIIB 小叶,Lateral hemisphere · VIIIB,VIIIB,left_VIIIB_l,6243,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+365,小脑半球外侧部,R,小脑半球外侧部 VIIIB 小叶,Lateral hemisphere · VIIIB,VIIIB,right_VIIIB_l,4136,位于小脑后叶下部，参与感觉运动或前庭相关加工。小叶边界不等同于功能网络分区。
+332,小脑半球外侧部,L,小脑半球外侧部 脚 I-2,Lateral hemisphere · CrusI-2,CrusI-2,left_VIIA_crusI_l2,7341,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+366,小脑半球外侧部,R,小脑半球外侧部 脚 I-2,Lateral hemisphere · CrusI-2,CrusI-2,right_VIIA_crusI_l2,7997,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+333,小脑半球外侧部,L,小脑半球外侧部 脚 II-2,Lateral hemisphere · CrusII-2,CrusII-2,left_VIIA_crusII_l2,453,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+367,小脑半球外侧部,R,小脑半球外侧部 脚 II-2,Lateral hemisphere · CrusII-2,CrusII-2,right_VIIA_crusII_l2,1551,位于小脑后叶。第 VI、VII 小叶部分区域与大脑联合皮层协同，涉及运动、语言及认知加工。
+371,小脑深核,L,齿状核,Dentate nucleus,DN,left_Dentate_nucleus,903,小脑深核中最大且最靠外侧者，经小脑上脚联系丘脑等结构，参与运动及认知调节。
+375,小脑深核,R,齿状核,Dentate nucleus,DN,right_Dentate_nucleus,912,小脑深核中最大且最靠外侧者，经小脑上脚联系丘脑等结构，参与运动及认知调节。
+373,小脑深核,L,顶核与中间核群,"Fastigial, globose and emboliform nuclei",FaGE,left_FaGE_nuclei,368,此标签合并顶核、球状核和栓状核。它们参与躯干姿势、平衡与肢体运动调节。
+377,小脑深核,R,顶核与中间核群,"Fastigial, globose and emboliform nuclei",FaGE,right_FaGE_nuclei,346,此标签合并顶核、球状核和栓状核。它们参与躯干姿势、平衡与肢体运动调节。

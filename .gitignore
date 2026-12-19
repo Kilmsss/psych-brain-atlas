@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+.cache/
+__pycache__/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+Thumbs.db

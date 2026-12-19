@@ -1,0 +1,335 @@
+{
+  "19490086": {
+    "pmid": "19490086",
+    "title": "A specific role for posterior dorsolateral striatum in human habit learning.",
+    "authors": "Tricomi E, Balleine BW, O'Doherty JP",
+    "year": "2009",
+    "journal": "Eur J Neurosci",
+    "doi": "10.1111/j.1460-9568.2009.06796.x",
+    "kind": "人体任务 fMRI"
+  },
+  "19776734": {
+    "pmid": "19776734",
+    "title": "Human and rodent homologies in action control: corticostriatal determinants of goal-directed and habitual action.",
+    "authors": "Balleine BW, O'Doherty JP",
+    "year": "2010",
+    "journal": "Neuropsychopharmacology",
+    "doi": "10.1038/npp.2009.131",
+    "kind": "跨物种综述"
+  },
+  "25740507": {
+    "pmid": "25740507",
+    "title": "Characterizing the associative content of brain structures involved in habitual and goal-directed actions in humans: a multivariate FMRI study.",
+    "authors": "McNamee D, Liljeholm M, Zika O, O'Doherty JP",
+    "year": "2015",
+    "journal": "J Neurosci",
+    "doi": "10.1523/JNEUROSCI.4677-14.2015",
+    "kind": "人体多变量 fMRI"
+  },
+  "35963543": {
+    "pmid": "35963543",
+    "title": "An fMRI meta-analysis of the role of the striatum in everyday-life vs laboratory-developed habits.",
+    "authors": "Guida P, Michiels M, Redgrave P, Luque D, Obeso I",
+    "year": "2022",
+    "journal": "Neurosci Biobehav Rev",
+    "doi": "10.1016/j.neubiorev.2022.104826",
+    "kind": "人体 fMRI 荟萃分析"
+  },
+  "22933790": {
+    "pmid": "22933790",
+    "title": "Corticostriatal connectivity underlies individual differences in the balance between habitual and goal-directed action control.",
+    "authors": "de Wit S, Watson P, Harsay HA, Cohen MX, van de Vijver I, et al.",
+    "year": "2012",
+    "journal": "J Neurosci",
+    "doi": "10.1523/JNEUROSCI.1088-12.2012",
+    "kind": "人体扩散 MRI"
+  },
+  "27069376": {
+    "pmid": "27069376",
+    "title": "Corticostriatal circuitry.",
+    "authors": "Haber SN",
+    "year": "2016",
+    "journal": "Dialogues Clin Neurosci",
+    "doi": "10.31887/DCNS.2016.18.1/shaber",
+    "kind": "解剖综述 · 含灵长类示踪"
+  },
+  "19812543": {
+    "pmid": "19812543",
+    "title": "The reward circuit: linking primate anatomy and human imaging.",
+    "authors": "Haber SN, Knutson B",
+    "year": "2010",
+    "journal": "Neuropsychopharmacology",
+    "doi": "10.1038/npp.2009.129",
+    "kind": "灵长类解剖与人体影像综述"
+  },
+  "29921146": {
+    "pmid": "29921146",
+    "title": "Reward Processing in Depression: A Conceptual and Meta-Analytic Review Across fMRI and EEG Studies.",
+    "authors": "Keren H, O'Callaghan G, Vidal-Ribas P, Buzzell GA, Brotman MA, et al.",
+    "year": "2018",
+    "journal": "Am J Psychiatry",
+    "doi": "10.1176/appi.ajp.2018.17101124",
+    "kind": "抑郁症 fMRI 与 EEG 荟萃分析"
+  },
+  "3085570": {
+    "pmid": "3085570",
+    "title": "Parallel organization of functionally segregated circuits linking basal ganglia and cortex.",
+    "authors": "Alexander GE, DeLong MR, Strick PL",
+    "year": "1986",
+    "journal": "Annu Rev Neurosci",
+    "doi": "10.1146/annurev.ne.09.030186.002041",
+    "kind": "基底节环路模型 · 综述"
+  },
+  "15708631": {
+    "pmid": "15708631",
+    "title": "Somatotopy in the basal ganglia: experimental and clinical evidence for segregated sensorimotor channels.",
+    "authors": "Romanelli P, Esposito V, Schaal DW, Heit G",
+    "year": "2005",
+    "journal": "Brain Res Brain Res Rev",
+    "doi": "10.1016/j.brainresrev.2004.09.008",
+    "kind": "感觉运动环路综述"
+  },
+  "7891852": {
+    "pmid": "7891852",
+    "title": "The organization of the basal ganglia-thalamocortical circuits: open interconnected rather than closed segregated.",
+    "authors": "Joel D, Weiner I",
+    "year": "1994",
+    "journal": "Neuroscience",
+    "doi": "10.1016/0306-4522(94)90536-3",
+    "kind": "解剖模型 · 评述"
+  },
+  "38594324": {
+    "pmid": "38594324",
+    "title": "From compulsivity to compulsion: the neural basis of compulsive disorders.",
+    "authors": "Robbins TW, Banca P, Belin D",
+    "year": "2024",
+    "journal": "Nat Rev Neurosci",
+    "doi": "10.1038/s41583-024-00807-z",
+    "kind": "跨诊断综述"
+  },
+  "26122585": {
+    "pmid": "26122585",
+    "title": "Neural signatures of human fear conditioning: an updated and extended meta-analysis of fMRI studies.",
+    "authors": "Fullana MA, Harrison BJ, Soriano-Mas C, Vervliet B, Cardoner N, et al.",
+    "year": "2016",
+    "journal": "Mol Psychiatry",
+    "doi": "10.1038/mp.2015.88",
+    "kind": "人体 fMRI 荟萃分析"
+  },
+  "40849409": {
+    "pmid": "40849409",
+    "title": "Neural correlates of human fear conditioning and sources of variability in 2199 individuals.",
+    "authors": "Radua J, Savage HS, Vilajosana E, Jamieson A, Abler B, et al.",
+    "year": "2025",
+    "journal": "Nat Commun",
+    "doi": "10.1038/s41467-025-63078-x",
+    "kind": "人体多中心 fMRI"
+  },
+  "9620698": {
+    "pmid": "9620698",
+    "title": "Human amygdala activation during conditioned fear acquisition and extinction: a mixed-trial fMRI study.",
+    "authors": "LaBar KS, Gatenby JC, Gore JC, LeDoux JE, Phelps EA",
+    "year": "1998",
+    "journal": "Neuron",
+    "doi": "10.1016/s0896-6273(00)80475-4",
+    "kind": "人体任务 fMRI"
+  },
+  "29530516": {
+    "pmid": "29530516",
+    "title": "Fear extinction in the human brain: A meta-analysis of fMRI studies in healthy participants.",
+    "authors": "Fullana MA, Albajes-Eizagirre A, Soriano-Mas C, Vervliet B, Cardoner N, et al.",
+    "year": "2018",
+    "journal": "Neurosci Biobehav Rev",
+    "doi": "10.1016/j.neubiorev.2018.03.002",
+    "kind": "人体 fMRI 荟萃分析"
+  },
+  "17217927": {
+    "pmid": "17217927",
+    "title": "Recall of fear extinction in humans activates the ventromedial prefrontal cortex and hippocampus in concert.",
+    "authors": "Milad MR, Wright CI, Orr SP, Pitman RK, Quirk GJ, et al.",
+    "year": "2007",
+    "journal": "Biol Psychiatry",
+    "doi": "10.1016/j.biopsych.2006.10.011",
+    "kind": "人体任务 fMRI"
+  },
+  "29981423": {
+    "pmid": "29981423",
+    "title": "A translational perspective on neural circuits of fear extinction: Current promises and challenges.",
+    "authors": "Sevenster D, Visser RM, D'Hooge R",
+    "year": "2018",
+    "journal": "Neurobiol Learn Mem",
+    "doi": "10.1016/j.nlm.2018.07.002",
+    "kind": "跨物种综述"
+  },
+  "23765157": {
+    "pmid": "23765157",
+    "title": "Cognitive reappraisal of emotion: a meta-analysis of human neuroimaging studies.",
+    "authors": "Buhle JT, Silvers JA, Wager TD, Lopez R, Onyemekwu C, et al.",
+    "year": "2014",
+    "journal": "Cereb Cortex",
+    "doi": "10.1093/cercor/bht154",
+    "kind": "人体影像荟萃分析"
+  },
+  "31278951": {
+    "pmid": "31278951",
+    "title": "Common and distinct neural correlates of fear extinction and cognitive reappraisal: A meta-analysis of fMRI studies.",
+    "authors": "Picó-Pérez M, Alemany-Navarro M, Dunsmoor JE, Radua J, Albajes-Eizagirre A, et al.",
+    "year": "2019",
+    "journal": "Neurosci Biobehav Rev",
+    "doi": "10.1016/j.neubiorev.2019.06.029",
+    "kind": "人体 fMRI 荟萃分析"
+  },
+  "20171926": {
+    "pmid": "20171926",
+    "title": "The multiple-demand (MD) system of the primate brain: mental programs for intelligent behaviour.",
+    "authors": "Duncan J",
+    "year": "2010",
+    "journal": "Trends Cogn Sci",
+    "doi": "10.1016/j.tics.2010.01.004",
+    "kind": "认知神经科学综述"
+  },
+  "10846167": {
+    "pmid": "10846167",
+    "title": "Dissociating the role of the dorsolateral prefrontal and anterior cingulate cortex in cognitive control.",
+    "authors": "MacDonald AW, Cohen JD, Stenger VA, Carter CS",
+    "year": "2000",
+    "journal": "Science",
+    "doi": "10.1126/science.288.5472.1835",
+    "kind": "人体任务 fMRI"
+  },
+  "28320224": {
+    "pmid": "28320224",
+    "title": "Identification of Common Neural Circuit Disruptions in Cognitive Control Across Psychiatric Disorders.",
+    "authors": "McTeague LM, Huemer J, Carreon DM, Jiang Y, Eickhoff SB, et al.",
+    "year": "2017",
+    "journal": "Am J Psychiatry",
+    "doi": "10.1176/appi.ajp.2017.16040400",
+    "kind": "跨诊断影像荟萃分析"
+  },
+  "21908230": {
+    "pmid": "21908230",
+    "title": "Large-scale brain networks and psychopathology: a unifying triple network model.",
+    "authors": "Menon V",
+    "year": "2011",
+    "journal": "Trends Cogn Sci",
+    "doi": "10.1016/j.tics.2011.08.003",
+    "kind": "理论模型 · 综述"
+  },
+  "20512370": {
+    "pmid": "20512370",
+    "title": "Saliency, switching, attention and control: a network model of insula function.",
+    "authors": "Menon V, Uddin LQ",
+    "year": "2010",
+    "journal": "Brain Struct Funct",
+    "doi": "10.1007/s00429-010-0262-0",
+    "kind": "功能网络模型 · 综述"
+  },
+  "18400922": {
+    "pmid": "18400922",
+    "title": "The brain's default network: anatomy, function, and relevance to disease.",
+    "authors": "Buckner RL, Andrews-Hanna JR, Schacter DL",
+    "year": "2008",
+    "journal": "Ann N Y Acad Sci",
+    "doi": "10.1196/annals.1440.011",
+    "kind": "解剖与功能综述"
+  },
+  "26632990": {
+    "pmid": "26632990",
+    "title": "Dynamic Resting-State Functional Connectivity in Major Depression.",
+    "authors": "Kaiser RH, Whitfield-Gabrieli S, Dillon DG, Goer F, Beltzer M, et al.",
+    "year": "2016",
+    "journal": "Neuropsychopharmacology",
+    "doi": "10.1038/npp.2015.352",
+    "kind": "人体静息态 fMRI"
+  },
+  "17329432": {
+    "pmid": "17329432",
+    "title": "Dissociable intrinsic connectivity networks for salience processing and executive control.",
+    "authors": "Seeley WW, Menon V, Schatzberg AF, Keller J, Glover GH, et al.",
+    "year": "2007",
+    "journal": "J Neurosci",
+    "doi": "10.1523/JNEUROSCI.5587-06.2007",
+    "kind": "人体静息态 fMRI"
+  },
+  "29301039": {
+    "pmid": "29301039",
+    "title": "Defining the Locus of Dopaminergic Dysfunction in Schizophrenia: A Meta-analysis and Test of the Mesolimbic Hypothesis.",
+    "authors": "McCutcheon R, Beck K, Jauhar S, Howes OD",
+    "year": "2018",
+    "journal": "Schizophr Bull",
+    "doi": "10.1093/schbul/sbx180",
+    "kind": "人体 PET/SPECT 荟萃分析"
+  },
+  "30621912": {
+    "pmid": "30621912",
+    "title": "Schizophrenia, Dopamine and the Striatum: From Biology to Symptoms.",
+    "authors": "McCutcheon RA, Abi-Dargham A, Howes OD",
+    "year": "2019",
+    "journal": "Trends Neurosci",
+    "doi": "10.1016/j.tins.2018.12.004",
+    "kind": "人体影像与机制综述"
+  },
+  "38203281": {
+    "pmid": "38203281",
+    "title": "Current Review of the Function and Regulation of Tuberoinfundibular Dopamine Neurons.",
+    "authors": "Qi-Lytle X, Sayers S, Wagner EJ",
+    "year": "2023",
+    "journal": "Int J Mol Sci",
+    "doi": "10.3390/ijms25010110",
+    "kind": "神经内分泌综述 · 含动物实验"
+  },
+  "11739329": {
+    "pmid": "11739329",
+    "title": "Dopamine as a prolactin (PRL) inhibitor.",
+    "authors": "Ben-Jonathan N, Hnasko R",
+    "year": "2001",
+    "journal": "Endocr Rev",
+    "doi": "10.1210/edrv.22.6.0451",
+    "kind": "神经内分泌综述"
+  },
+  "40830715": {
+    "pmid": "40830715",
+    "title": "Antipsychotic-Related Prolactin Changes: A Systematic Review and Dose-Response Meta-analysis.",
+    "authors": "Lin X, Siafis S, Tian J, Wu H, Qin M, et al.",
+    "year": "2025",
+    "journal": "CNS Drugs",
+    "doi": "10.1007/s40263-025-01218-z",
+    "kind": "临床试验荟萃分析"
+  },
+  "37537284": {
+    "pmid": "37537284",
+    "title": "Antipsychotic dose, dopamine D2 receptor occupancy and extrapyramidal side-effects: a systematic review and dose-response meta-analysis.",
+    "authors": "Siafis S, Wu H, Wang D, Burschinski A, Nomura N, et al.",
+    "year": "2023",
+    "journal": "Mol Psychiatry",
+    "doi": "10.1038/s41380-023-02203-y",
+    "kind": "临床试验荟萃分析"
+  },
+  "30446950": {
+    "pmid": "30446950",
+    "title": "Dopamine: Functions, Signaling, and Association with Neurological Diseases.",
+    "authors": "Klein MO, Battagello DS, Cardoso AR, Hauser DN, Bittencourt JC, et al.",
+    "year": "2019",
+    "journal": "Cell Mol Neurobiol",
+    "doi": "10.1007/s10571-018-0632-3",
+    "kind": "多巴胺通路综述"
+  },
+  "17408759": {
+    "pmid": "17408759",
+    "title": "Dopamine neuron systems in the brain: an update.",
+    "authors": "Björklund A, Dunnett SB",
+    "year": "2007",
+    "journal": "Trends Neurosci",
+    "doi": "10.1016/j.tins.2007.03.006",
+    "kind": "神经解剖综述 · 含动物示踪"
+  },
+  "22832566": {
+    "pmid": "22832566",
+    "title": "The organization of the human striatum estimated by intrinsic functional connectivity.",
+    "authors": "Choi EY, Yeo BT, Buckner RL",
+    "year": "2012",
+    "journal": "J Neurophysiol",
+    "doi": "10.1152/jn.00270.2012",
+    "kind": "人体静息态 fMRI"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "psych-brain-atlas",
+  "version": "1.0.0",
+  "description": "Offline 3D human brain atlas with psychiatric circuit overlays.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kilmsss/psych-brain-atlas.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/bundle.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "playwright test",
+    "preview": "python -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  },
+  "dependencies": {
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "esbuild": "^0.27.0",
+    "typescript": "~5.9.3"
+  }
+}
